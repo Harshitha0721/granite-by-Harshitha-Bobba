@@ -2,7 +2,7 @@
 
 Rails.application.routes.draw do
 
-  resources :tasks, only: :index
+  resources :tasks, only: :index, param: :slug
 
   root "home#index"
 
